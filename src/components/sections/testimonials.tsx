@@ -36,7 +36,7 @@ export function Testimonials() {
         <SectionHeading
           eyebrow="Reviews"
           title="What Chennai says after the visit"
-          sub="Unfiltered words from homes and businesses we serve — the details they mention are the details we obsess over."
+          sub="Unfiltered words from homes we serve — the details they mention are the details we obsess over."
         />
 
         <div className="overflow-hidden" ref={emblaRef}>

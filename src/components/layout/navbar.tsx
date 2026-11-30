@@ -13,7 +13,6 @@ const links = [
   { href: "/services", label: "Services" },
   { href: "/locations", label: "Service Areas" },
   { href: "/services/amc-plans", label: "AMC" },
-  { href: "/services/commercial-ac-service", label: "Commercial" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
 ];

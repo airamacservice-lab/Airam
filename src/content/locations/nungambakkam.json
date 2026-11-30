@@ -2,11 +2,11 @@
   "slug": "nungambakkam",
   "name": "Nungambakkam",
   "tagline": "Quiet, precise AC care for central Chennai",
-  "headline": "White-Glove AC Service for Nungambakkam's Bungalows, Boutiques and Offices",
+  "headline": "White-Glove AC Service for Nungambakkam's Bungalows and Apartments",
   "intro": [
-    "Nungambakkam holds a rare mix. Consulates and corporate floors along Haddows Road and Nungambakkam High Road. Boutiques and cafes on Khader Nawaz Khan Road. Homes that range from colonial-era bungalows behind old compound walls to full-floor luxury apartments off Sterling Road. Air conditioners here work hard and are expected to work silently. Airam sends background-verified, uniformed technicians who arrive on time, lay floor sheets before opening a panel, and leave the room exactly as they found it.",
+    "Nungambakkam holds a rare mix. Tree-lined stretches along Haddows Road and Nungambakkam High Road. Homes that range from colonial-era bungalows behind old compound walls to full-floor luxury apartments off Sterling Road. Air conditioners here work hard and are expected to work silently. Airam sends background-verified, uniformed technicians who arrive on time, lay floor sheets before opening a panel, and leave the room exactly as they found it.",
     "Central Chennai heat has its own character. Traffic on College Road and the Sterling Road junction coats condenser coils in fine dust, so cooling fades months before it should. Heritage bungalows carry long refrigerant runs and decades-old wiring, and May's 40°C afternoons combined with voltage dips push compressors and PCBs to their limit. We service every major brand — Daikin, LG, Blue Star, Voltas, Mitsubishi Electric, O General and more — with transparent upfront pricing and up to a 90-day service warranty on repairs.",
-    "Booking is straightforward. Same-day slots, 60-90 minute reach in covered areas, GST-registered billing and a digital invoice before we leave. Basic split AC service starts from ₹499, deep cleaning from ₹799. For showrooms and offices we schedule around business hours, so a cassette unit on KNK Road is serviced, tested and dry before the first customer walks in. No surprises on the bill. No mess on the floor."
+    "Booking is straightforward. Same-day slots, 60-90 minute reach in covered areas, GST-registered billing and a digital invoice before we leave. Basic split AC service starts from ₹499, deep cleaning from ₹799. No surprises on the bill. No mess on the floor."
   ],
   "neighbourhoods": [
     "Khader Nawaz Khan Road",
@@ -39,8 +39,8 @@
   ],
   "popularServices": [
     "split-ac-service",
-    "cassette-ac-service",
     "ac-deep-cleaning",
+    "ac-cooling-issues",
     "ac-pcb-repair",
     "ac-gas-filling",
     "amc-plans"
@@ -55,18 +55,18 @@
     {
       "name": "Ashwin K.",
       "area": "Tirumurthy Nagar",
-      "quote": "Our boutique's cassette AC on KNK Road was dripping onto the display racks. Airam came at 8 am, fixed the drain line, and we opened on time. Quoted ₹799, paid ₹799.",
+      "quote": "Our bedroom split was dripping onto the wall. Airam came the same morning, fixed the drain line, and had the room dry and cooling again. Quoted ₹799, paid ₹799.",
       "rating": 5
     }
   ],
   "faqs": [
     {
       "question": "How quickly can a technician reach Nungambakkam?",
-      "answer": "Nungambakkam is a covered area, so we typically reach within 60-90 minutes. Same-day slots are usually available, including early-morning visits for boutiques and offices that want work finished before opening hours."
+      "answer": "Nungambakkam is a covered area, so we typically reach within 60-90 minutes. Same-day slots are usually available, including early-morning and evening visits for homes that want the work finished around the family's routine."
     },
     {
       "question": "Which parts of Nungambakkam do you cover?",
-      "answer": "The full district — Khader Nawaz Khan Road, Nungambakkam High Road, Sterling Road, College Road, Haddows Road, Wallace Garden, Tirumurthy Nagar, Mahalingapuram and the lanes around Valluvar Kottam. We handle homes, heritage bungalows, offices and retail spaces alike."
+      "answer": "The full district — Khader Nawaz Khan Road, Nungambakkam High Road, Sterling Road, College Road, Haddows Road, Wallace Garden, Tirumurthy Nagar, Mahalingapuram and the lanes around Valluvar Kottam. We handle homes, heritage bungalows and apartments alike."
     },
     {
       "question": "What AC problems are most common in this area?",

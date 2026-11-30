@@ -153,7 +153,7 @@ export function Hero({
           <div>
             <dt className="sr-only">Sulekha rating</dt>
             <dd className="flex items-center gap-1.5 text-3xl font-bold text-ink-900">
-              4.6
+              {site.rating.value}
               <Star className="size-6 fill-current text-amber-400" aria-hidden />
             </dd>
             <dd className="mt-1 text-sm text-ink-500">
