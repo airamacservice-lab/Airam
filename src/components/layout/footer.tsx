@@ -26,8 +26,8 @@ export function Footer() {
           </Link>
           <p className="mt-4 text-sm leading-relaxed text-ink-500">
             A family-run AC company built on a simple idea: fix it properly,
-            price it honestly, and stand behind the work. Serving homes and
-            businesses across Chennai.
+            price it honestly, and stand behind the work. Serving homes
+            across Chennai.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-ink-700">
@@ -39,7 +39,9 @@ export function Footer() {
               Verified Technicians
             </span>
           </div>
-          <p className="mt-3 text-xs text-ink-400">GSTIN: {site.gstin}</p>
+          {site.gstin ? (
+            <p className="mt-3 text-xs text-ink-400">GSTIN: {site.gstin}</p>
+          ) : null}
         </div>
 
         <nav aria-label="Services">

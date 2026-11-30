@@ -18,7 +18,7 @@ export const homeFaqs = [
   {
     question: "Which AC brands do you service?",
     answer:
-      "All major brands: Daikin, LG, Voltas, Blue Star, Samsung, Carrier, Hitachi, O General, Mitsubishi Electric and Panasonic — split, window, cassette, ductable, VRV and VRF systems.",
+      "All major brands: Daikin, LG, Voltas, Blue Star, Samsung, Carrier, Hitachi, O General, Mitsubishi Electric and Panasonic — split and window ACs.",
   },
   {
     question: "How is your pricing kept transparent?",

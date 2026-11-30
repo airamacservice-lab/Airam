@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import type { BookingOption } from "@/components/booking/booking-form";
 import { BeforeAfter } from "@/components/sections/before-after";
-import { Commercial } from "@/components/sections/commercial";
 import { Coverage } from "@/components/sections/coverage";
 import { EmergencyBanner } from "@/components/sections/emergency-banner";
 import { Faq } from "@/components/sections/faq";
@@ -46,7 +45,6 @@ export default function Home() {
       <Coverage locations={locations} />
       <BeforeAfter />
       <WhyAiram />
-      <Commercial />
       <Testimonials />
       <Faq items={homeFaqs} />
       <EmergencyBanner />

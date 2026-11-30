@@ -46,9 +46,9 @@ export const testimonials: Testimonial[] = [
   {
     name: "Suresh V.",
     area: "T. Nagar",
-    service: "Showroom cassette AC",
+    service: "Deep cleaning — 2 units",
     quote:
-      "They serviced all four cassette units overnight, after closing hours. Not a minute of business lost during festival season — that is why we signed the AMC.",
+      "They deep-cleaned both splits in our flat before the wedding season rush. Floor sheets down, coils jet-washed, and the rooms were cool again the same evening. That is why we signed the AMC.",
     rating: 5,
   },
   {

@@ -15,7 +15,7 @@ export const serviceSchema = z.object({
   name: z.string(),
   shortName: z.string(),
   icon: z.string(),
-  category: z.enum(["repair", "installation", "maintenance", "commercial"]),
+  category: z.enum(["repair", "installation", "maintenance"]),
   tagline: z.string(),
   headline: z.string(),
   summary: z.string(),
@@ -84,7 +84,6 @@ export type Post = z.infer<typeof postSchema>;
 export const SERVICE_ORDER = [
   "split-ac-service",
   "window-ac-service",
-  "cassette-ac-service",
   "ac-cooling-issues",
   "ac-gas-filling",
   "ac-deep-cleaning",
@@ -93,10 +92,6 @@ export const SERVICE_ORDER = [
   "ac-pcb-repair",
   "ac-compressor-repair",
   "amc-plans",
-  "vrv-service",
-  "vrf-service",
-  "commercial-ac-service",
-  "commercial-amc-contracts",
 ] as const;
 
 export const LOCATION_ORDER = [

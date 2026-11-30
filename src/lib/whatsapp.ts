@@ -19,11 +19,6 @@ export function waEmergency(): string {
   );
 }
 
-export function waCommercial(): string {
-  return waLink(
-    "Hi, I'm enquiring about commercial AC service / AMC for our premises. Please share details and arrange a site visit.",
-  );
-}
 
 export function waAmc(plan?: string): string {
   const p = plan ? ` (*${plan}* plan)` : "";

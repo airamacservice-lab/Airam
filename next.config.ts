@@ -8,6 +8,32 @@ const nextConfig: NextConfig = {
         destination: "/services",
         permanent: true,
       },
+      // Retired commercial / large-system services — keep old URLs from 404ing.
+      {
+        source: "/services/cassette-ac-service",
+        destination: "/services",
+        permanent: true,
+      },
+      {
+        source: "/services/vrf-service",
+        destination: "/services",
+        permanent: true,
+      },
+      {
+        source: "/services/vrv-service",
+        destination: "/services",
+        permanent: true,
+      },
+      {
+        source: "/services/commercial-ac-service",
+        destination: "/services",
+        permanent: true,
+      },
+      {
+        source: "/services/commercial-amc-contracts",
+        destination: "/services",
+        permanent: true,
+      },
     ];
   },
 };

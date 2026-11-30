@@ -21,7 +21,7 @@ export function ServicesGrid({
         <SectionHeading
           eyebrow="What we fix"
           title="Every AC problem. One trusted team."
-          sub="From a quick filter service to a full VRF health audit — transparent pricing, genuine parts, warranty in writing."
+          sub="From a quick filter service to a full jet deep clean — transparent pricing, genuine parts, warranty in writing."
         />
 
         <Stagger className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
